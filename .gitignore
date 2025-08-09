@@ -1,0 +1,14 @@
+# Ignore all HDF5 files
+*.h5
+
+# Ignore data folders with large files
+Data/img/
+Data/mask/
+Data/TestData/img/
+Data/ValidData/img/
+
+# Ignore other common unnecessary files
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
